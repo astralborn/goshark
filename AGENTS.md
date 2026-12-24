@@ -35,10 +35,11 @@
 
 ## Testing
 
+- Every feature and bug fix must include automated tests for its behavior, including relevant edge and error cases; do not rely on manual testing alone.
 - Place tests in the same package, named `*_test.go`.
 - Use table-driven tests for logic with multiple cases.
 - Mock external dependencies (e.g., file reads, network) for deterministic tests.
-- Run `go test ./...` before every commit.
+- Run relevant targeted tests during development and `go test ./...` before completing work or committing.
 
 ---
 

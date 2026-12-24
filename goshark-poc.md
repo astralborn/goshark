@@ -2,7 +2,14 @@
 
 *A small Wireshark-style packet analyzer in Go: POC schema and notes*
 
-netscope captures network traffic from a live interface or reads a saved .pcap file, decodes each packet into layers and named fields, and shows them in the terminal. A browser interface is planned on top of the same packet data. The schema below shows how a packet moves through the program and what is already built.
+> **Status:** This is a legacy design note and does not describe the current
+> `goshark` implementation. For supported commands and features, see
+> [README.md](README.md), and for planned work see [ROADMAP.md](ROADMAP.md).
+> Several components below are proposals, not shipped functionality.
+
+netscope was the proposed name for a packet analyzer that captures network
+traffic from a live interface or reads a saved .pcap file. A browser interface
+was planned on top of the packet data. The schema below records that design.
 
 ## 1. Schema
 
