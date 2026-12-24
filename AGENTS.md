@@ -73,6 +73,6 @@ func SummarizePacket(pkt gopacket.Packet) string {
 
 ## Future Agents
 
-- Web server and browser UI (see `goshark-poc.md` for planned architecture).
+- Web server and browser UI (see `ROADMAP.md` for planned features).
 
 ---
